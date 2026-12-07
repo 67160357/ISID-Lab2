@@ -1,0 +1,12 @@
+{
+  "courses": [
+    {"course_code": "CS101", "course_name": "Programming Fundamentals", "day": "Wed", "start": "08:00", "end": "10:00", "room": "SC-102"},
+    {"course_code": "CS201", "course_name": "Data Structures", "day": "Mon", "start": "13:00", "end": "15:00", "room": "ENG-201"},
+    {"course_code": "CS301", "course_name": "Database Systems", "day": "Wed", "start": "10:30", "end": "12:30", "room": "SC-102"},
+    {"course_code": "AI201", "course_name": "Introduction to AI", "day": "Wed", "start": "09:00", "end": "12:00", "room": "SC-301"},
+    {"course_code": "AI301", "course_name": "Machine Learning", "day": "Wed", "start": "14:00", "end": "17:00", "room": "IT-LAB1"},
+    {"course_code": "IT220", "course_name": "Computer Networks", "day": "Tue", "start": "10:00", "end": "12:00", "room": "ENG-201"},
+    {"course_code": "IT310", "course_name": "Web Development", "day": "Wed", "start": "13:00", "end": "15:00", "room": "ENG-204"},
+    {"course_code": "89034367", "course_name": "Intelligent System Integration and Design", "day": "Wed", "start": "16:45", "end": "19:45", "room": "SC-101"}
+  ]
+}

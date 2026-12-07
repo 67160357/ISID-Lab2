@@ -1,0 +1,38 @@
+{
+  "operating_hours": {"open": "08:00", "close": "20:00"},
+  "rooms": [
+    {"room_id": "SC-101", "building": "Science Building", "capacity": 40},
+    {"room_id": "SC-102", "building": "Science Building", "capacity": 30},
+    {"room_id": "SC-301", "building": "Science Building", "capacity": 60},
+    {"room_id": "ENG-201", "building": "Engineering Building", "capacity": 20},
+    {"room_id": "ENG-204", "building": "Engineering Building", "capacity": 25},
+    {"room_id": "ENG-301", "building": "Engineering Building", "capacity": 50},
+    {"room_id": "LIB-A1", "building": "Library", "capacity": 8},
+    {"room_id": "LIB-A2", "building": "Library", "capacity": 8},
+    {"room_id": "LIB-B1", "building": "Library", "capacity": 12},
+    {"room_id": "IT-LAB1", "building": "IT Building", "capacity": 30}
+  ],
+  "bookings": [
+    {"room_id": "SC-101", "date": "2026-12-02", "start": "14:00", "end": "16:00", "title": "Club meeting"},
+    {"room_id": "SC-101", "date": "2026-12-02", "start": "16:45", "end": "19:45", "title": "89034367 Lecture"},
+    {"room_id": "SC-102", "date": "2026-12-02", "start": "08:00", "end": "10:00", "title": "CS101 Lecture"},
+    {"room_id": "SC-102", "date": "2026-12-02", "start": "10:30", "end": "12:30", "title": "CS301 Lecture"},
+    {"room_id": "SC-102", "date": "2026-12-02", "start": "18:00", "end": "20:00", "title": "Evening workshop"},
+    {"room_id": "SC-301", "date": "2026-12-02", "start": "09:00", "end": "12:00", "title": "AI201 Lecture"},
+    {"room_id": "SC-301", "date": "2026-12-02", "start": "17:00", "end": "19:00", "title": "Guest lecture"},
+    {"room_id": "ENG-201", "date": "2026-12-02", "start": "12:00", "end": "13:00", "title": "Seminar"},
+    {"room_id": "ENG-201", "date": "2026-12-02", "start": "18:30", "end": "19:30", "title": "Staff meeting"},
+    {"room_id": "ENG-204", "date": "2026-12-02", "start": "13:00", "end": "15:00", "title": "IT310 Lecture"},
+    {"room_id": "ENG-204", "date": "2026-12-02", "start": "17:30", "end": "18:30", "title": "Tutoring"},
+    {"room_id": "ENG-301", "date": "2026-12-02", "start": "16:30", "end": "18:00", "title": "Workshop"},
+    {"room_id": "LIB-A1", "date": "2026-12-02", "start": "18:00", "end": "19:00", "title": "Reading club"},
+    {"room_id": "LIB-A2", "date": "2026-12-02", "start": "15:00", "end": "17:00", "title": "Study group"},
+    {"room_id": "LIB-A2", "date": "2026-12-02", "start": "17:30", "end": "18:30", "title": "Study group 2"},
+    {"room_id": "LIB-B1", "date": "2026-12-02", "start": "17:30", "end": "19:00", "title": "Thesis meeting"},
+    {"room_id": "IT-LAB1", "date": "2026-12-02", "start": "13:30", "end": "14:00", "title": "Maintenance"},
+    {"room_id": "IT-LAB1", "date": "2026-12-02", "start": "14:00", "end": "17:00", "title": "AI301 Lecture"},
+    {"room_id": "IT-LAB1", "date": "2026-12-02", "start": "17:00", "end": "19:00", "title": "Lab session"},
+    {"room_id": "SC-102", "date": "2026-12-03", "start": "09:00", "end": "11:00", "title": "Seminar"},
+    {"room_id": "LIB-A1", "date": "2026-12-03", "start": "13:00", "end": "16:00", "title": "Workshop"}
+  ]
+}
